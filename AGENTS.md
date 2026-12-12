@@ -1,6 +1,6 @@
 # AI-CREW / Theophysics — Agent Collaboration Charter
 
-**Status:** Active instruction for Kimi and future AI collaborators.  
+**Status:** Active instruction for every AI collaborator on the crew (originally written for Kimi).  
 **Adopted:** October 29, 2026  
 **Author:** David Lowe  
 **Scope:** All work in this repository and related Theophysics projects.
